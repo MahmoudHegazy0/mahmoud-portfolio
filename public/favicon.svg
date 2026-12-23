@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e3a8a" />
+    </linearGradient>
+    <linearGradient id="accent" x1="14" y1="16" x2="50" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60a5fa" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bg)" />
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="#60a5fa" stroke-opacity="0.35" stroke-width="1.5" />
+  <!-- Top Server Blade -->
+  <rect x="14" y="15" width="36" height="14" rx="4" fill="#0b1120" stroke="url(#accent)" stroke-width="2" />
+  <circle cx="21" cy="22" r="2.2" fill="#34d399" />
+  <rect x="28" y="20.5" width="16" height="3" rx="1.5" fill="#60a5fa" fill-opacity="0.7" />
+  <!-- Bottom Server Blade -->
+  <rect x="14" y="35" width="36" height="14" rx="4" fill="#0b1120" stroke="url(#accent)" stroke-width="2" />
+  <circle cx="21" cy="42" r="2.2" fill="#38bdf8" />
+  <rect x="28" y="40.5" width="16" height="3" rx="1.5" fill="#60a5fa" fill-opacity="0.7" />
+</svg>
