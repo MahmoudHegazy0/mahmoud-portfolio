@@ -29,10 +29,7 @@ export default function App() {
     root.lang = lang;
     root.dir = lang === 'ar' ? 'rtl' : 'ltr';
     localStorage.setItem('mh_lang', lang);
-    document.title =
-      lang === 'ar'
-        ? 'محمود حجازي — أخصائي تكنولوجيا معلومات (IT)'
-        : 'Mahmoud Hegazy — IT Specialist';
+    document.title = 'Mahmoud Hegazy — IT & Systems Portfolio';
   }, [lang]);
 
   useEffect(() => {
