@@ -2,6 +2,7 @@ import { motion } from 'framer-motion';
 import {
   ArrowDownRight,
   ArrowDownLeft,
+  CheckCircle2,
   Github,
   Linkedin,
   Mail,
@@ -264,24 +265,27 @@ export default function Hero({ lang, theme }: HeroProps) {
                   </span>
                 </div>
 
-                <dl className="divide-y divide-line px-6 py-2">
-                  {PROFILE.summaryRows.map((row, idx) => (
+                <div className="divide-y divide-line px-6 py-2">
+                  {PROFILE.about.highlights[lang].map((item, idx) => (
                     <motion.div
-                      key={row.label.en}
+                      key={item.label}
                       initial={{ opacity: 0, x: isRtl ? -12 : 12 }}
                       animate={{ opacity: 1, x: 0 }}
                       transition={{ duration: 0.45, delay: 0.35 + idx * 0.08 }}
-                      className="flex flex-col justify-between gap-1 py-4 sm:flex-row sm:items-center sm:gap-4"
+                      className="flex items-start gap-3 py-4"
                     >
-                      <dt className="shrink-0 text-xs font-medium text-subtle">
-                        {row.label[lang]}
-                      </dt>
-                      <dd className="text-sm font-semibold text-ink sm:text-end">
-                        {row.value[lang]}
-                      </dd>
+                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-accent" />
+                      <div className="text-sm leading-relaxed">
+                        <span className="block font-semibold text-ink">
+                          {item.label}
+                        </span>
+                        <span className="text-xs text-muted">
+                          {item.value}
+                        </span>
+                      </div>
                     </motion.div>
                   ))}
-                </dl>
+                </div>
               </SpotlightCard>
             </div>
           </motion.div>
