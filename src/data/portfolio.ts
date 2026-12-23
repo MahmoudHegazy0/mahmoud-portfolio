@@ -93,9 +93,9 @@ export const PROFILE = {
     ],
     ar: [
       'أخصائي تقنية معلومات (IT)',
-      'أخصائي الدعم الفني والأنظمة',
+      'أخصائي إدارة الأنظمة والبنية التحتية',
       'خريج علوم الحاسب',
-      'متخصص في معالجة الأعطال التقنية',
+      'أخصائي تشغيل الأنظمة ومعالجة التحديات التقنية',
     ],
   },
   availability: {
@@ -104,15 +104,15 @@ export const PROFILE = {
   },
   tagline: {
     en: 'Computer Science graduate focused on IT operations and technical support — combining structured troubleshooting, strong systems understanding, and clear professional communication.',
-    ar: 'خريج علوم الحاسب، أركز على عمليات تقنية المعلومات والدعم الفني، وأجمع بين المنهجية الدقيقة في حل المشكلات التقنية، والفهم المتكامل للأنظمة، ومهارات التواصل المهني الواضح.',
+    ar: 'خريج علوم الحاسب، أركز على إدارة عمليات تقنية المعلومات وتشغيل الأنظمة، وأجمع بين المنهجية الدقيقة في حل المشكلات التقنية، والفهم المتكامل للبنية التحتية، ومهارات التواصل المهني الواضح.',
   },
   location: {
-    en: 'ElShuhada, Menofia, Egypt',
-    ar: 'الشهداء، المنوفية، مصر',
+    en: 'Ain Shams, Cairo, Egypt',
+    ar: 'عين شمس، القاهرة، مصر',
   },
   shortLocation: {
-    en: 'Menofia, Egypt',
-    ar: 'المنوفية، مصر',
+    en: 'Ain Shams, Cairo',
+    ar: 'عين شمس، القاهرة',
   },
   email: 'Mahmoudhegazy1090@gmail.com',
   phoneDisplay: '+20 109 014 7084',
@@ -135,7 +135,7 @@ export const PROFILE = {
     },
     {
       label: { en: 'Core Focus', ar: 'مجال التركيز' },
-      value: { en: 'IT Operations & Technical Support', ar: 'عمليات الـ IT والدعم الفني' },
+      value: { en: 'IT Operations & Technical Support', ar: 'تشغيل الأنظمة وإدارة بيئة العمل (IT Operations)' },
     },
     {
       label: { en: 'Languages', ar: 'اللغات' },
@@ -163,7 +163,7 @@ export const PROFILE = {
   about: {
     lead: {
       en: 'An IT Specialist combining hands-on technical support with a real software engineering foundation.',
-      ar: 'أخصائي تقنية معلومات أجمع بين الدعم الفني الميداني وفهم البرمجيات من الجذور.',
+      ar: 'أخصائي تقنية معلومات أجمع بين إدارة الأنظمة وتشغيلها وفهم البرمجيات من الجذور.',
     },
     paragraphs: {
       en: [
@@ -171,8 +171,8 @@ export const PROFILE = {
         'With hands-on familiarity in Windows Server administration (Active Directory, DNS, DHCP, and user permissions), core networking troubleshooting (TCP/IP, LAN/Wi-Fi), and a Computer Science background, I bridge engineering teams and everyday users with clear documentation.',
       ],
       ar: [
-        'أتعامل مع الأعطال التقنية بشكل عملي ومنظم؛ أبدأ بتحديد السبب الفعلي للمشكلة سواء في الأجهزة، أو خدمات Windows Server، أو أساسيات الشبكات والاتصال، ثم أطبّق حلاً مستقراً يمنع تكرارها.',
-        'ومع خبرتي العملية في إدارة Windows Server (مثل Active Directory وDNS وDHCP وإدارة الصلاحيات)، وأساسيات الشبكات (TCP/IP وحل مشاكل الاتصال)، إلى جانب دراستي لعلوم الحاسب، أستطيع دعم المستخدمين والفرق التقنية بكفاءة وتوثيق واضح.',
+        'أتعامل مع التحديات التقنية بشكل عملي ومنظم؛ أبدأ بتحديد السبب الجذري للمشكلة سواء في الأجهزة، أو خدمات Windows Server، أو أساسيات الشبكات والاتصال، ثم أطبّق حلاً مستقراً يمنع تكرارها.',
+        'ومع خبرتي العملية في إدارة Windows Server (مثل Active Directory وDNS وDHCP وإدارة الصلاحيات)، وأساسيات الشبكات (TCP/IP وحل مشكلات الاتصال)، إلى جانب دراستي لعلوم الحاسب، أستطيع مسانَدة المستخدمين والفرق التقنية بكفاءة وتوثيق واضح.',
       ],
     },
     highlights: {
@@ -184,17 +184,17 @@ export const PROFILE = {
       ],
       ar: [
         { label: 'المؤهل العلمي', value: 'بكالوريوس علوم الحاسب — أكاديمية طيبة (2024)' },
-        { label: 'التخصص والأنظمة', value: 'Windows Server (AD / DNS / DHCP)، أساسيات الشبكات، والدعم الفني' },
+        { label: 'التخصص والأنظمة', value: 'Windows Server (AD / DNS / DHCP)، أساسيات الشبكات، وتشغيل الأنظمة' },
         { label: 'التدريب والخبرة', value: 'خريج Route Academy (عام) + مدرب تقني Top Web (عام)' },
         { label: 'اللغات', value: 'العربية (اللغة الأم) · الإنجليزية (متقدم)' },
       ],
     },
     pillars: [
       {
-        title: { en: 'Root-Cause Troubleshooting', ar: 'تشخيص جذور الأعطال' },
+        title: { en: 'Root-Cause Troubleshooting', ar: 'تحليل وحل المشكلات التقنية' },
         desc: {
           en: 'Fast, structured isolation of hardware, OS, network, and software issues to minimize downtime.',
-          ar: 'تحديد منهجي وسريع لأسباب الأعطال في الأجهزة والأنظمة والبرمجيات لتقليل وقت التوقف.',
+          ar: 'تحديد منهجي وسريع لجذور المشكلات في الأجهزة والأنظمة والبرمجيات للحفاظ على استقرار بيئة العمل.',
         },
       },
       {
@@ -229,7 +229,7 @@ export const PROFILE = {
           'Documenting resolutions clearly and coordinating with colleagues according to operational priorities.',
         ],
         ar: [
-          'دعم عمليات تقنية المعلومات اليومية، ومعالجة الأعطال التقنية، وتقديم المساعدة الفنية للمستخدمين في بيئة عمل فعلية.',
+          'إدارة عمليات تقنية المعلومات اليومية، ومعالجة التحديات التقنية، ومسانَدة المستخدمين في بيئة عمل فعلية.',
           'ضمان جاهزية واستقرار الأجهزة والبرمجيات وأدوات الإنتاجية الداخلية لضمان استمرارية العمل.',
           'توثيق الحلول التقنية بدقة، والتنسيق مع الزملاء وفقاً لأولويات التشغيل.',
         ],
@@ -442,7 +442,7 @@ export const PROFILE = {
   skills: [
     {
       id: 'it',
-      title: { en: 'IT & Operations', ar: 'تقنية المعلومات والدعم الفني' },
+      title: { en: 'IT & Operations', ar: 'تقنية المعلومات وتشغيل الأنظمة' },
       subtitle: { en: 'Primary focus', ar: 'مجال التركيز الأساسي' },
       icon: 'server',
       items: [
