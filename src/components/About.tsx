@@ -37,30 +37,12 @@ export default function About({ lang }: AboutProps) {
 
         {/* Executive Overview Grid */}
         <div className="grid gap-8 lg:grid-cols-12 lg:items-start lg:gap-10">
-          {/* Lead + Concise Story */}
+          {/* At-a-Glance Quick Facts Card (First) */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.6 }}
-            className="space-y-5 lg:col-span-7"
-          >
-            <p className="text-2xl font-semibold leading-snug text-ink sm:text-[1.7rem]">
-              {PROFILE.about.lead[lang]}
-            </p>
-            <div className="space-y-4 text-base leading-relaxed text-muted">
-              {PROFILE.about.paragraphs[lang].map((p, i) => (
-                <p key={i}>{p}</p>
-              ))}
-            </div>
-          </motion.div>
-
-          {/* At-a-Glance Quick Facts Card */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.2 }}
-            transition={{ duration: 0.6, delay: 0.1 }}
             className="lg:col-span-5"
           >
             <SpotlightCard className="rounded-2xl border border-line bg-surface p-6 shadow-luxury">
@@ -82,6 +64,24 @@ export default function About({ lang }: AboutProps) {
                 ))}
               </ul>
             </SpotlightCard>
+          </motion.div>
+
+          {/* Lead + Concise Story */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ duration: 0.6, delay: 0.1 }}
+            className="space-y-5 lg:col-span-7"
+          >
+            <p className="text-2xl font-semibold leading-snug text-ink sm:text-[1.7rem]">
+              {PROFILE.about.lead[lang]}
+            </p>
+            <div className="space-y-4 text-base leading-relaxed text-muted">
+              {PROFILE.about.paragraphs[lang].map((p, i) => (
+                <p key={i}>{p}</p>
+              ))}
+            </div>
           </motion.div>
         </div>
 
