@@ -21,7 +21,7 @@ export default function About({ lang }: AboutProps) {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.25 }}
           transition={{ duration: 0.6 }}
-          className="mb-14 flex flex-col gap-3"
+          className="mb-12 flex flex-col gap-3"
         >
           <div className="flex items-center gap-3">
             <span className="font-mono text-xs text-accent">{sec.num}</span>
@@ -35,9 +35,8 @@ export default function About({ lang }: AboutProps) {
           </h2>
         </motion.div>
 
-        {/* Executive Overview Grid */}
-        <div className="grid gap-8 lg:grid-cols-12 lg:items-start lg:gap-10">
-          {/* At-a-Glance Quick Facts Card (First) */}
+        {/* Narrative directly under About Me */}
+        <div className="grid gap-8 lg:grid-cols-12 lg:gap-12">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -45,48 +44,48 @@ export default function About({ lang }: AboutProps) {
             transition={{ duration: 0.6 }}
             className="lg:col-span-5"
           >
-            <SpotlightCard className="rounded-2xl border border-line bg-surface p-6 shadow-luxury">
-              <div className="mb-4 flex items-center justify-between border-b border-line pb-3">
-                <span className="font-mono text-xs font-semibold uppercase tracking-wider text-accent rtl:font-sans rtl:tracking-normal">
-                  {lang === 'ar' ? 'ملخص سريع' : 'AT A GLANCE'}
-                </span>
-                <span className="h-2 w-2 rounded-full bg-emerald-400" />
-              </div>
-              <ul className="space-y-3.5">
-                {PROFILE.about.highlights[lang].map((item) => (
-                  <li key={item.label} className="flex items-start gap-3">
-                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-accent" />
-                    <div className="text-sm">
-                      <span className="block font-semibold text-ink">{item.label}</span>
-                      <span className="text-muted">{item.value}</span>
-                    </div>
-                  </li>
-                ))}
-              </ul>
-            </SpotlightCard>
+            <p className="text-2xl font-semibold leading-snug text-ink sm:text-[1.7rem]">
+              {PROFILE.about.lead[lang]}
+            </p>
           </motion.div>
 
-          {/* Lead + Concise Story */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="space-y-5 lg:col-span-7"
+            className="space-y-4 text-base leading-relaxed text-muted lg:col-span-7"
           >
-            <p className="text-2xl font-semibold leading-snug text-ink sm:text-[1.7rem]">
-              {PROFILE.about.lead[lang]}
-            </p>
-            <div className="space-y-4 text-base leading-relaxed text-muted">
-              {PROFILE.about.paragraphs[lang].map((p, i) => (
-                <p key={i}>{p}</p>
-              ))}
-            </div>
+            {PROFILE.about.paragraphs[lang].map((p, i) => (
+              <p key={i}>{p}</p>
+            ))}
           </motion.div>
         </div>
 
+        {/* Clean 4-item Key Facts Strip */}
+        <motion.div
+          initial={{ opacity: 0, y: 18 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 0.55, delay: 0.1 }}
+          className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-4"
+        >
+          {PROFILE.about.highlights[lang].map((item) => (
+            <div
+              key={item.label}
+              className="flex items-start gap-2.5 rounded-xl border border-line bg-surface/80 p-4"
+            >
+              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-accent" />
+              <div className="text-xs leading-relaxed">
+                <span className="block font-semibold text-ink">{item.label}</span>
+                <span className="text-muted">{item.value}</span>
+              </div>
+            </div>
+          ))}
+        </motion.div>
+
         {/* 3 Numbered Pillar Cards */}
-        <div className="mt-12 grid gap-5 md:grid-cols-3">
+        <div className="mt-8 grid gap-5 md:grid-cols-3">
           {PROFILE.about.pillars.map((pillar, i) => {
             const Icon = PILLAR_ICONS[i];
             const num = `0${i + 1}`;
