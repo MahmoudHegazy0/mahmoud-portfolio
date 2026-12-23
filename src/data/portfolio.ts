@@ -162,29 +162,29 @@ export const PROFILE = {
   ],
   about: {
     lead: {
-      en: 'Turning technical complexity into stable systems and effortless daily work.',
-      ar: 'أحوّل الأعطال والتعقيد التقني إلى أنظمة مستقرة وتجربة عمل يومية سلسة.',
+      en: 'An IT Specialist combining hands-on technical support with a real software engineering foundation.',
+      ar: 'أخصائي تقنية معلومات أجمع بين الدعم الفني الميداني وفهم البرمجيات من الجذور.',
     },
     paragraphs: {
       en: [
-        'I am a 2024 Computer Science graduate working in IT operations and technical support. My strength lies in diagnosing root causes quickly, keeping workstations and software reliable, and stepping in so teams never lose momentum.',
-        'With a 1-year intensive Front-End diploma from Route Academy and a full year teaching programming at Top Web, I combine real software awareness with calm, clear communication for both technical and non-technical users.',
+        'I approach technical issues practically and methodically — isolating whether the root cause lies in hardware, Windows Server services, basic network connectivity, or software, and applying a stable fix that prevents repeat disruptions.',
+        'With hands-on familiarity in Windows Server administration (Active Directory, DNS, DHCP, and user permissions), core networking troubleshooting (TCP/IP, LAN/Wi-Fi), and a Computer Science background, I bridge engineering teams and everyday users with clear documentation.',
       ],
       ar: [
-        'خريج علوم الحاسب (2024) وأعمل في مجال تقنية المعلومات والدعم الفني. أركّز على الوصول لجذور الأعطال بسرعة، وضمان استقرار الأجهزة والأنظمة، ومساعدة فرق العمل على إنجاز مهامهم دون أي تعطّل.',
-        'جمعت بين دبلومة مكثفة لمدة عام في Route Academy وعام كامل من التدريس التقني في Top Web — وهو ما منحني فهماً حقيقياً لكيفية بناء البرمجيات وقدرة على شرح الحلول التقنية ببساطة وهدوء لأي مستخدم.',
+        'أتعامل مع الأعطال التقنية بشكل عملي ومنظم؛ أبدأ بتحديد السبب الفعلي للمشكلة سواء في الأجهزة، أو خدمات Windows Server، أو أساسيات الشبكات والاتصال، ثم أطبّق حلاً مستقراً يمنع تكرارها.',
+        'ومع خبرتي العملية في إدارة Windows Server (مثل Active Directory وDNS وDHCP وإدارة الصلاحيات)، وأساسيات الشبكات (TCP/IP وحل مشاكل الاتصال)، إلى جانب دراستي لعلوم الحاسب، أستطيع دعم المستخدمين والفرق التقنية بكفاءة وتوثيق واضح.',
       ],
     },
     highlights: {
       en: [
         { label: 'Degree', value: 'B.Sc. Computer Science — Thebes Academy (2024)' },
-        { label: 'Current Focus', value: 'IT Operations, Troubleshooting & End-User Support' },
+        { label: 'Core IT Focus', value: 'Windows Server (AD / DNS / DHCP), Networking Basics & Technical Support' },
         { label: 'Training & Teaching', value: 'Route Academy (1 Yr) + Top Web Instructor (1 Yr)' },
         { label: 'Languages', value: 'Arabic (Native) · English (Advanced)' },
       ],
       ar: [
         { label: 'المؤهل العلمي', value: 'بكالوريوس علوم الحاسب — أكاديمية طيبة (2024)' },
-        { label: 'التخصص الحالي', value: 'تشغيل تقنية المعلومات، تشخيص الأعطال والدعم الفني' },
+        { label: 'التخصص والأنظمة', value: 'Windows Server (AD / DNS / DHCP)، أساسيات الشبكات، والدعم الفني' },
         { label: 'التدريب والخبرة', value: 'خريج Route Academy (عام) + مدرب تقني Top Web (عام)' },
         { label: 'اللغات', value: 'العربية (اللغة الأم) · الإنجليزية (متقدم)' },
       ],
@@ -445,7 +445,16 @@ export const PROFILE = {
       title: { en: 'IT & Operations', ar: 'تقنية المعلومات والدعم الفني' },
       subtitle: { en: 'Primary focus', ar: 'مجال التركيز الأساسي' },
       icon: 'server',
-      items: ['IT Technical Support', 'Troubleshooting', 'Systems & Software Setup', 'End-User Assistance', 'Microsoft Office', 'Technical Documentation'],
+      items: [
+        'Windows Server (AD / GPO)',
+        'DNS & DHCP',
+        'Networking Basics (TCP/IP)',
+        'IT Technical Support',
+        'Troubleshooting',
+        'Systems & Software Setup',
+        'Microsoft Office',
+        'Technical Documentation',
+      ],
     },
     {
       id: 'apis',
@@ -491,7 +500,7 @@ export const UI_COPY = {
       cardStatus: 'Active in IT',
     },
     sections: {
-      about: { num: '01', eyebrow: 'About', title: 'IT focus, backed by computer science.' },
+      about: { num: '01', eyebrow: 'About', title: 'How I work in IT.' },
       experience: {
         num: '02',
         eyebrow: 'Career & Education',
@@ -572,7 +581,7 @@ export const UI_COPY = {
       cardStatus: 'أعمل في الـ IT',
     },
     sections: {
-      about: { num: '01', eyebrow: 'نبذة عني', title: 'تركيز مهني في تقنية المعلومات.' },
+      about: { num: '01', eyebrow: 'نبذة عني', title: 'أسلوب عملي في مجال الـ IT' },
       experience: {
         num: '02',
         eyebrow: 'المسيرة المهنية والأكاديمية',
