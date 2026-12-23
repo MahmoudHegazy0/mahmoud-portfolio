@@ -162,39 +162,53 @@ export const PROFILE = {
   ],
   about: {
     lead: {
-      en: 'Reliable IT execution backed by a solid Computer Science foundation and disciplined communication.',
-      ar: 'أداء موثوق في مجال تقنية المعلومات، يرتكز على أساس أكاديمي في علوم الحاسب وتواصل مهني منظم.',
+      en: 'Bridging hands-on IT reliability with a Computer Science mindset and clear human communication.',
+      ar: 'أجمع بين كفاءة التشغيل في تقنية المعلومات، والمنهجية الهندسية لعلوم الحاسب، والتواصل الواضح مع المستخدمين.',
     },
     paragraphs: {
       en: [
-        'I hold a Bachelor’s degree in Computer Science from Thebes Academy (2024) and currently work in Information Technology (IT) operations and technical support. My focus is resolving technical issues efficiently, maintaining stable systems and workflows, and enabling teams to work productively without disruption.',
-        'Prior to dedicating my career fully to IT, I completed a one-year intensive training program at Route Academy and served for one year as a technical instructor at Top Web, teaching both adults and young learners. That background equips me with strong analytical thinking, clear documentation habits, and the ability to communicate technical solutions effectively.',
+        'As a 2024 Computer Science graduate working in IT operations and technical support, I focus on keeping systems dependable, diagnosing root causes fast, and ensuring teams stay productive without technical friction.',
+        'My background spans a 1-year intensive Front-End diploma at Route Academy and a full year as a technical instructor at Top Web — giving me the rare ability to understand how software works under the hood and explain solutions clearly to any user.',
       ],
       ar: [
-        'حاصل على درجة البكالوريوس في علوم الحاسب من أكاديمية طيبة عام 2024، وأعمل حالياً في مجال تقنية المعلومات والدعم الفني. يرتكز دوري على تشخيص المشكلات التقنية ومعالجتها بكفاءة، وضمان استقرار الأجهزة والبرمجيات وسير العمل، ودعم فرق العمل لتحقيق أعلى إنتاجية دون انقطاع.',
-        'وقبل التفرغ الكامل لمجال تقنية المعلومات، أتممت برنامجاً تدريبياً مكثفاً لمدة عام في أكاديمية Route، كما عملت لمدة عام مدرباً تقنياً في Top Web لتدريس البالغين والناشئين. وقد أكسبتني هذه الخبرة مهارات تحليلية متقدمة، ودقة في التوثيق، وقدرة فعالة على إيصال الحلول التقنية بأسلوب مبسط وواضح.',
+        'بصفتي خريج علوم الحاسب عام 2024 وأعمل حالياً في مجال تقنية المعلومات والدعم الفني، أركّز على استقرار الأنظمة، وتشخيص جذور الأعطال بسرعة ودقة، وضمان استمرار عمل الفرق دون أي توقف تقني.',
+        'وتستند خبرتي إلى دبلومة مكثفة لمدة عام في أكاديمية Route، وعام كامل كمدرب تقني في Top Web؛ مما يمنحني فهماً عميقاً لآلية عمل البرمجيات وقدرة عالية على تبسيط الحلول التقنية وتوثيقها بوضوح.',
+      ],
+    },
+    highlights: {
+      en: [
+        { label: 'Degree', value: 'B.Sc. Computer Science — Thebes Academy (2024)' },
+        { label: 'Current Focus', value: 'IT Operations, Troubleshooting & End-User Support' },
+        { label: 'Training & Teaching', value: 'Route Academy (1 Yr) + Top Web Instructor (1 Yr)' },
+        { label: 'Languages', value: 'Arabic (Native) · English (Advanced)' },
+      ],
+      ar: [
+        { label: 'المؤهل العلمي', value: 'بكالوريوس علوم الحاسب — أكاديمية طيبة (2024)' },
+        { label: 'التخصص الحالي', value: 'تشغيل تقنية المعلومات، تشخيص الأعطال والدعم الفني' },
+        { label: 'التدريب والخبرة', value: 'خريج Route Academy (عام) + مدرب تقني Top Web (عام)' },
+        { label: 'اللغات', value: 'العربية (اللغة الأم) · الإنجليزية (متقدم)' },
       ],
     },
     pillars: [
       {
-        title: { en: 'Technical Support & Troubleshooting', ar: 'الدعم الفني وتشخيص الأعطال' },
+        title: { en: 'Root-Cause Troubleshooting', ar: 'تشخيص جذور الأعطال' },
         desc: {
-          en: 'Methodical diagnosis of hardware, software, and user-level issues to keep daily operations running smoothly.',
-          ar: 'تشخيص منهجي للأعطال التقنية المتعلقة بالأجهزة والبرمجيات والمستخدمين لضمان استمرارية العمليات اليومية بسلاسة.',
+          en: 'Fast, structured isolation of hardware, OS, network, and software issues to minimize downtime.',
+          ar: 'تحديد منهجي وسريع لأسباب الأعطال في الأجهزة والأنظمة والبرمجيات لتقليل وقت التوقف.',
         },
       },
       {
-        title: { en: 'Systems & Technical Foundation', ar: 'فهم الأنظمة والأساس التقني' },
+        title: { en: 'Engineering & API Awareness', ar: 'فهم البرمجيات والأنظمة' },
         desc: {
-          en: 'Grounded in Computer Science principles, API concepts, version control, and Agile team workflows.',
-          ar: 'خلفية متينة في مبادئ علوم الحاسب، ومفاهيم واجهات البرمجة (APIs)، وإدارة الإصدارات، ومنهجيات العمل المنظم (Agile).',
+          en: 'Hands-on familiarity with web apps, APIs, Git workflows, and Agile tools like Jira.',
+          ar: 'إلمام عملي بتطبيقات الويب، وواجهات البرمجة (APIs)، وGit، وأدوات العمل المنظم مثل Jira.',
         },
       },
       {
-        title: { en: 'Documentation & User Guidance', ar: 'التوثيق وتوجيه المستخدمين' },
+        title: { en: 'Clarity, Training & Docs', ar: 'التوثيق وتوجيه المستخدمين' },
         desc: {
-          en: 'Honed through a full year of formal instruction, enabling clear guidance, patience, and structured reporting.',
-          ar: 'خبرة مكتسبة من عام كامل في التدريب التقني، تعزز القدرة على توجيه المستخدمين وإعداد التوثيق الواضح والمنظم.',
+          en: 'Proven ability to guide non-technical users patiently and write clean operational documentation.',
+          ar: 'قدرة مثبتة على مساعدة المستخدمين بصبر ووضوح، وإعداد تقارير وتوثيق تقني منظم.',
         },
       },
     ],
