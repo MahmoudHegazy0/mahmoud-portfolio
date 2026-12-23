@@ -162,17 +162,17 @@ export const PROFILE = {
   ],
   about: {
     lead: {
-      en: 'Bridging hands-on IT reliability with a Computer Science mindset and clear human communication.',
-      ar: 'أجمع بين كفاءة التشغيل في تقنية المعلومات، والمنهجية الهندسية لعلوم الحاسب، والتواصل الواضح مع المستخدمين.',
+      en: 'Turning technical complexity into stable systems and effortless daily work.',
+      ar: 'أحوّل الأعطال والتعقيد التقني إلى أنظمة مستقرة وتجربة عمل يومية سلسة.',
     },
     paragraphs: {
       en: [
-        'As a 2024 Computer Science graduate working in IT operations and technical support, I focus on keeping systems dependable, diagnosing root causes fast, and ensuring teams stay productive without technical friction.',
-        'My background spans a 1-year intensive Front-End diploma at Route Academy and a full year as a technical instructor at Top Web — giving me the rare ability to understand how software works under the hood and explain solutions clearly to any user.',
+        'I am a 2024 Computer Science graduate working in IT operations and technical support. My strength lies in diagnosing root causes quickly, keeping workstations and software reliable, and stepping in so teams never lose momentum.',
+        'With a 1-year intensive Front-End diploma from Route Academy and a full year teaching programming at Top Web, I combine real software awareness with calm, clear communication for both technical and non-technical users.',
       ],
       ar: [
-        'بصفتي خريج علوم الحاسب عام 2024 وأعمل حالياً في مجال تقنية المعلومات والدعم الفني، أركّز على استقرار الأنظمة، وتشخيص جذور الأعطال بسرعة ودقة، وضمان استمرار عمل الفرق دون أي توقف تقني.',
-        'وتستند خبرتي إلى دبلومة مكثفة لمدة عام في أكاديمية Route، وعام كامل كمدرب تقني في Top Web؛ مما يمنحني فهماً عميقاً لآلية عمل البرمجيات وقدرة عالية على تبسيط الحلول التقنية وتوثيقها بوضوح.',
+        'خريج علوم الحاسب (2024) وأعمل في مجال تقنية المعلومات والدعم الفني. أركّز على الوصول لجذور الأعطال بسرعة، وضمان استقرار الأجهزة والأنظمة، ومساعدة فرق العمل على إنجاز مهامهم دون أي تعطّل.',
+        'جمعت بين دبلومة مكثفة لمدة عام في Route Academy وعام كامل من التدريس التقني في Top Web — وهو ما منحني فهماً حقيقياً لكيفية بناء البرمجيات وقدرة على شرح الحلول التقنية ببساطة وهدوء لأي مستخدم.',
       ],
     },
     highlights: {
