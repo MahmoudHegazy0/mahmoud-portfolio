@@ -47,7 +47,7 @@ export default function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="relative min-h-screen bg-canvas text-ink">
+      <div className="relative min-h-screen overflow-x-clip bg-canvas text-ink">
         <Navbar
           lang={lang}
           theme={theme}
