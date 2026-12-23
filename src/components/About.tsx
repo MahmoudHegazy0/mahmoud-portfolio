@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Layout, Workflow, MessageSquareCode, CheckCircle2 } from 'lucide-react';
+import { Layout, Workflow, MessageSquareCode } from 'lucide-react';
 import SpotlightCard from './SpotlightCard';
 import { PROFILE, UI_COPY, type Language } from '../data/portfolio';
 
@@ -62,30 +62,8 @@ export default function About({ lang }: AboutProps) {
           </motion.div>
         </div>
 
-        {/* Clean 4-item Key Facts Strip */}
-        <motion.div
-          initial={{ opacity: 0, y: 18 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.2 }}
-          transition={{ duration: 0.55, delay: 0.1 }}
-          className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-4"
-        >
-          {PROFILE.about.highlights[lang].map((item) => (
-            <div
-              key={item.label}
-              className="flex items-start gap-2.5 rounded-xl border border-line bg-surface/80 p-4"
-            >
-              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-accent" />
-              <div className="text-xs leading-relaxed">
-                <span className="block font-semibold text-ink">{item.label}</span>
-                <span className="text-muted">{item.value}</span>
-              </div>
-            </div>
-          ))}
-        </motion.div>
-
         {/* 3 Numbered Pillar Cards */}
-        <div className="mt-8 grid gap-5 md:grid-cols-3">
+        <div className="mt-12 grid gap-5 md:grid-cols-3">
           {PROFILE.about.pillars.map((pillar, i) => {
             const Icon = PILLAR_ICONS[i];
             const num = `0${i + 1}`;
