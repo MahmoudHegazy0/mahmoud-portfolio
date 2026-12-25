@@ -1,3 +1,8 @@
+import yummyImg from '../assets/yummy.jpg';
+import reactSpaImg from '../assets/react-spa.jpg';
+import bookmarkImg from '../assets/bookmark.jpg';
+import authUiImg from '../assets/auth-ui.jpg';
+
 export type Language = 'en' | 'ar';
 export type Theme = 'dark' | 'light';
 export type ProjectCategory = 'all' | 'react' | 'api' | 'javascript';
@@ -21,6 +26,7 @@ export interface ProjectItem {
   };
   tech: string[];
   year: string;
+  image: string;
   repoUrl: string;
   liveUrl: string;
 }
@@ -345,6 +351,7 @@ export const PROFILE = {
       },
       tech: ['JavaScript', 'jQuery', 'TheMealDB API', 'Bootstrap', 'CSS3'],
       year: '2024',
+      image: yummyImg,
       repoUrl: 'https://github.com/MahmoudHegazy0/Yummy',
       liveUrl: 'https://mahmoudhegazy0.github.io/Yummy/',
     },
@@ -375,6 +382,7 @@ export const PROFILE = {
       },
       tech: ['React 18', 'React Router v6', 'JavaScript', 'Bootstrap 5', 'FontAwesome'],
       year: '2024',
+      image: reactSpaImg,
       repoUrl: 'https://github.com/MahmoudHegazy0/task1_react',
       liveUrl: 'https://mahmoudhegazy0.github.io/task1_react/',
     },
@@ -405,6 +413,7 @@ export const PROFILE = {
       },
       tech: ['HTML5', 'CSS3', 'JavaScript', 'localStorage', 'Bootstrap'],
       year: '2023',
+      image: bookmarkImg,
       repoUrl: 'https://github.com/MahmoudHegazy0/Book-Mark',
       liveUrl: 'https://mahmoudhegazy0.github.io/Book-Mark/',
     },
@@ -435,6 +444,7 @@ export const PROFILE = {
       },
       tech: ['HTML5', 'CSS3', 'JavaScript', 'localStorage'],
       year: '2023',
+      image: authUiImg,
       repoUrl: 'https://github.com/MahmoudHegazy0/login-',
       liveUrl: 'https://mahmoudhegazy0.github.io/login-/',
     },

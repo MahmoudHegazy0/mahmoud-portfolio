@@ -78,6 +78,14 @@ export default function ProjectModal({ project, lang, onClose }: ProjectModalPro
 
             {/* Body */}
             <div className="p-6 sm:p-7">
+              <div className="mb-6 overflow-hidden rounded-xl border border-line bg-elevated">
+                <img
+                  src={project.image}
+                  alt={project.title[lang]}
+                  className="aspect-[16/9] w-full object-cover"
+                />
+              </div>
+
               <p className="text-sm leading-relaxed text-muted sm:text-base">
                 {project.description[lang]}
               </p>

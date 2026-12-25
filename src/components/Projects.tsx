@@ -81,7 +81,7 @@ export default function Projects({ lang, onSelectProject }: ProjectsProps) {
           </div>
         </div>
 
-        {/* Pure Typographic Executive Grid (No Images) */}
+        {/* Projects Grid with Visual Previews */}
         <motion.div layout className="grid gap-6 md:grid-cols-2">
           <AnimatePresence mode="popLayout">
             {visibleProjects.map((project) => (
@@ -98,6 +98,22 @@ export default function Projects({ lang, onSelectProject }: ProjectsProps) {
                   innerClassName="flex flex-col justify-between"
                 >
                   <div>
+                  {/* Project Screenshot Preview */}
+                  <button
+                    type="button"
+                    onClick={() => onSelectProject(project)}
+                    className="relative mb-5 block aspect-[16/10] w-full overflow-hidden rounded-xl border border-line bg-elevated text-start focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                    aria-label={project.title[lang]}
+                  >
+                    <img
+                      src={project.image}
+                      alt={project.title[lang]}
+                      loading="lazy"
+                      className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+                    />
+                    <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-transparent opacity-60 transition-opacity duration-300 group-hover:opacity-30" />
+                  </button>
+
                   {/* Top Metadata Bar */}
                   <div className="flex items-center justify-between border-b border-line pb-4">
                     <span className="font-mono text-xs font-semibold text-accent">

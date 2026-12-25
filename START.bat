@@ -1,3 +1,4 @@
+
 @echo off
 title Mahmoud Hegazy Portfolio
 cd /d "%~dp0"
@@ -16,6 +17,6 @@ if not exist "node_modules" (
 )
 
 echo [+] Starting portfolio server...
-start "" http://127.0.0.1:5173/
+start "" http://127.0.0.1:5173/mahmoud-portfolio/
 call npm.cmd run dev -- --host 127.0.0.1 --port 5173
 pause
