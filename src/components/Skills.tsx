@@ -98,7 +98,7 @@ export default function Skills({ lang }: SkillsProps) {
               <p className="text-xs text-subtle">
                 {lang === 'ar'
                   ? 'كفاءة عالية في التواصل التقني والمهني'
-                  : 'Proficient technical & professional communication'}
+                  : 'What I work in'}
               </p>
             </div>
           </div>
