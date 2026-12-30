@@ -93,9 +93,9 @@ export const PROFILE = {
   typedRoles: {
     en: [
       'IT Specialist',
-      'Technical Support Specialist',
-      'Computer Science Graduate',
-      'Systems & Operations Focus',
+      'Technical support',
+      'Computer Science graduate',
+      'Systems and operations',
     ],
     ar: [
       'أخصائي تقنية معلومات (IT)',
@@ -105,11 +105,11 @@ export const PROFILE = {
     ],
   },
   availability: {
-    en: 'Currently working in IT · Open to professional connections',
+    en: 'Working in IT now. Open to connect.',
     ar: 'أعمل حالياً في مجال تقنية المعلومات · متاح للتواصل المهني',
   },
   tagline: {
-    en: 'Computer Science graduate focused on IT operations and technical support — combining structured troubleshooting, strong systems understanding, and clear professional communication.',
+    en: 'Computer Science graduate working in IT operations and support. I troubleshoot in a fixed order, keep systems documented, and explain things in plain language.',
     ar: 'خريج علوم الحاسب، أركز على إدارة عمليات تقنية المعلومات وتشغيل الأنظمة، وأجمع بين المنهجية الدقيقة في حل المشكلات التقنية، والفهم المتكامل للبنية التحتية، ومهارات التواصل المهني الواضح.',
   },
   location: {
@@ -141,11 +141,11 @@ export const PROFILE = {
     },
     {
       label: { en: 'Core Focus', ar: 'مجال التركيز' },
-      value: { en: 'IT Operations & Technical Support', ar: 'تشغيل الأنظمة وإدارة بيئة العمل (IT Operations)' },
+      value: { en: 'IT operations and technical support', ar: 'تشغيل الأنظمة وإدارة بيئة العمل (IT Operations)' },
     },
     {
       label: { en: 'Languages', ar: 'اللغات' },
-      value: { en: 'Arabic (Native) · English (Advanced)', ar: 'العربية (اللغة الأم) · الإنجليزية (متقدم)' },
+      value: { en: 'Arabic (native), English (advanced)', ar: 'العربية (اللغة الأم) · الإنجليزية (متقدم)' },
     },
   ],
   stats: [
@@ -154,27 +154,27 @@ export const PROFILE = {
       label: { en: 'B.Sc. Computer Science', ar: 'بكالوريوس علوم الحاسب' },
     },
     {
-      value: '1 Yr',
-      label: { en: 'Technical Instruction', ar: 'خبرة في التدريب التقني' },
+      value: '2 Yr',
+      label: { en: 'Technical instruction', ar: 'خبرة في التدريب التقني' },
     },
     {
       value: '1 Yr',
-      label: { en: 'Route Intensive Diploma', ar: 'برنامج تدريبي مكثف — Route' },
+      label: { en: 'Route intensive diploma', ar: 'برنامج تدريبي مكثف — Route' },
     },
     {
       value: '4',
-      label: { en: 'Published GitHub Projects', ar: 'مشاريع تقنية منشورة' },
+      label: { en: 'GitHub projects', ar: 'مشاريع تقنية منشورة' },
     },
   ],
   about: {
     lead: {
-      en: 'An IT Specialist combining hands-on technical support with a real software engineering foundation.',
+      en: 'I do IT support, and I studied computer science, so I know what is happening under the software.',
       ar: 'أخصائي تقنية معلومات أجمع بين إدارة الأنظمة وتشغيلها وفهم البرمجيات من الجذور.',
     },
     paragraphs: {
       en: [
-        'I approach technical issues practically and methodically — isolating whether the root cause lies in hardware, Windows Server services, basic network connectivity, or software, and applying a stable fix that prevents repeat disruptions.',
-        'With hands-on familiarity in Windows Server administration (Active Directory, DNS, DHCP, and user permissions), core networking troubleshooting (TCP/IP, LAN/Wi-Fi), and a Computer Science background, I bridge engineering teams and everyday users with clear documentation.',
+        'When something breaks, I check one layer at a time: the hardware, the Windows Server services, the network, then the software. Once I find the cause, I fix it properly so the same problem does not come back next week.',
+        'Day to day that means Active Directory, DNS, DHCP and user permissions on Windows Server, plus TCP/IP and LAN/Wi-Fi problems. The CS background helps me talk to developers, and my notes are written for whoever reads them next.',
       ],
       ar: [
         'أتعامل مع التحديات التقنية بشكل عملي ومنظم؛ أبدأ بتحديد السبب الجذري للمشكلة سواء في الأجهزة، أو خدمات Windows Server، أو أساسيات الشبكات والاتصال، ثم أطبّق حلاً مستقراً يمنع تكرارها.',
@@ -183,10 +183,10 @@ export const PROFILE = {
     },
     highlights: {
       en: [
-        { label: 'Degree', value: 'B.Sc. Computer Science — Thebes Academy (2024)' },
-        { label: 'Core IT Focus', value: 'Windows Server (AD / DNS / DHCP), Networking Basics & Technical Support' },
-        { label: 'Training & Teaching', value: 'Route Academy (1 Yr) + Top Web Instructor (1 Yr)' },
-        { label: 'Languages', value: 'Arabic (Native) · English (Advanced)' },
+        { label: 'Degree', value: 'B.Sc. Computer Science, Thebes Academy, 2024' },
+        { label: 'Core IT focus', value: 'Windows Server (AD, DNS, DHCP), networking basics, technical support' },
+        { label: 'Training and teaching', value: 'Route Academy, 1 year. Front-end instructor at Top Web, 2 years.' },
+        { label: 'Languages', value: 'Arabic (native), English (advanced)' },
       ],
       ar: [
         { label: 'المؤهل العلمي', value: 'بكالوريوس علوم الحاسب — أكاديمية طيبة (2024)' },
@@ -197,23 +197,23 @@ export const PROFILE = {
     },
     pillars: [
       {
-        title: { en: 'Root-Cause Troubleshooting', ar: 'تحليل وحل المشكلات التقنية' },
+        title: { en: 'Finding the cause', ar: 'تحليل وحل المشكلات التقنية' },
         desc: {
-          en: 'Fast, structured isolation of hardware, OS, network, and software issues to minimize downtime.',
+          en: 'I narrow it down layer by layer, so the fix holds.',
           ar: 'تحديد منهجي وسريع لجذور المشكلات في الأجهزة والأنظمة والبرمجيات للحفاظ على استقرار بيئة العمل.',
         },
       },
       {
-        title: { en: 'Engineering & API Awareness', ar: 'فهم البرمجيات والأنظمة' },
+        title: { en: 'Developer context', ar: 'فهم البرمجيات والأنظمة' },
         desc: {
-          en: 'Hands-on familiarity with web apps, APIs, Git workflows, and Agile tools like Jira.',
+          en: 'I have built web apps, worked with APIs and Git, and used Jira in a team.',
           ar: 'إلمام عملي بتطبيقات الويب، وواجهات البرمجة (APIs)، وGit، وأدوات العمل المنظم مثل Jira.',
         },
       },
       {
-        title: { en: 'Clarity, Training & Docs', ar: 'التوثيق وتوجيه المستخدمين' },
+        title: { en: 'Clear writing and teaching', ar: 'التوثيق وتوجيه المستخدمين' },
         desc: {
-          en: 'Proven ability to guide non-technical users patiently and write clean operational documentation.',
+          en: 'I taught this for two years, and I write fixes down so they can be reused.',
           ar: 'قدرة مثبتة على مساعدة المستخدمين بصبر ووضوح، وإعداد تقارير وتوثيق تقني منظم.',
         },
       },
@@ -230,9 +230,9 @@ export const PROFILE = {
       current: true,
       bullets: {
         en: [
-          'Supporting daily IT operations, technical troubleshooting, and end-user assistance in a live workplace environment.',
-          'Ensuring reliable setup and continuity across workstations, software tools, and internal productivity workflows.',
-          'Documenting resolutions clearly and coordinating with colleagues according to operational priorities.',
+          'I handle day-to-day IT support and fix problems for staff in a live workplace.',
+          'I keep workstations and internal tools running, so people do not lose time.',
+          'Every fix gets written down, and I coordinate with colleagues when a job needs more than one person.',
         ],
         ar: [
           'إدارة عمليات تقنية المعلومات اليومية، ومعالجة التحديات التقنية، ومسانَدة المستخدمين في بيئة عمل فعلية.',
@@ -245,15 +245,14 @@ export const PROFILE = {
       id: 'top-web',
       role: { en: 'Front-End Instructor', ar: 'مدرب تقني (Front-End)' },
       company: { en: 'Top Web', ar: 'Top Web' },
-      period: { en: '1 Year', ar: 'عام واحد' },
+      period: { en: '2 Years', ar: 'عام واحد' },
       type: 'work',
       bullets: {
         en: [
-          'Delivered structured technical courses for both adults and young learners.',
-          'Translated complex technical concepts into clear, practical, and easy-to-follow lessons.',
-          'Designed hands-on exercises and guided projects to strengthen learner proficiency.',
-          'Adapted communication and instructional methods across diverse skill levels.',
-          'Developed strong presentation, mentoring, and stakeholder communication skills.',
+          'Taught front-end courses to adults and to kids.',
+          'Turned hard topics into lessons people could follow and use.',
+          'Built the exercises and projects students worked through.',
+          'Adjusted the pace for complete beginners and for people who already coded.',
         ],
         ar: [
           'تقديم برامج تدريبية تقنية منظمة للبالغين والناشئين.',
@@ -272,10 +271,10 @@ export const PROFILE = {
       type: 'training',
       bullets: {
         en: [
-          'Completed an intensive one-year program covering HTML, CSS, JavaScript, and React fundamentals.',
-          'Built structured, responsive web applications incorporating REST API integration.',
-          'Practiced version control using Git & GitHub, clean code standards, and analytical problem solving.',
-          'Gained practical familiarity with Agile (Scrum) methodologies and Jira workflow tracking.',
+          'One-year intensive program: HTML, CSS, JavaScript, React.',
+          'Built responsive apps that pull data from REST APIs.',
+          'Used Git and GitHub on every project, and kept the code readable.',
+          'Worked in Scrum and tracked tasks in Jira.',
         ],
         ar: [
           'إتمام برنامج تدريبي مكثف لمدة عام شمل أساسيات HTML وCSS وJavaScript وReact.',
@@ -289,13 +288,13 @@ export const PROFILE = {
       id: 'thebes',
       role: { en: 'Bachelor of Computer Science', ar: 'بكالوريوس علوم الحاسب' },
       company: { en: 'Thebes Academy', ar: 'أكاديمية طيبة' },
-      period: { en: 'Oct 2020 — Jul 2024', ar: 'أكتوبر 2020 — يوليو 2024' },
-      location: { en: 'Giza — Cairo, Egypt', ar: 'الجيزة — القاهرة، مصر' },
+      period: { en: 'Oct 2020 to Jul 2024', ar: 'أكتوبر 2020 — يوليو 2024' },
+      location: { en: 'Giza, Cairo, Egypt', ar: 'الجيزة — القاهرة، مصر' },
       type: 'education',
       bullets: {
         en: [
-          'Comprehensive academic foundation in algorithms, software engineering, and web systems.',
-          'Graduated in 2024 with strong analytical and practical technical competencies.',
+          'Coursework in algorithms, software engineering and web systems.',
+          'Graduated in 2024.',
         ],
         ar: [
           'دراسة أكاديمية شاملة للخوارزميات، وهندسة البرمجيات، وأنظمة الويب.',
@@ -328,19 +327,19 @@ export const PROFILE = {
       id: 'yummy',
       index: '01',
       title: { en: 'Yummy', ar: 'Yummy — تطبيق استكشاف الوصفات' },
-      subtitle: { en: 'API-Powered Meal Explorer', ar: 'تطبيق تفاعلي يعتمد على واجهة برمجة تطبيقات (API)' },
+      subtitle: { en: 'Meal explorer built on an API', ar: 'تطبيق تفاعلي يعتمد على واجهة برمجة تطبيقات (API)' },
       category: 'api',
       categoryLabel: { en: 'API', ar: 'API' },
       description: {
-        en: 'Dynamic recipe discovery application powered by TheMealDB API. Supports search by name or initial letter, filtering by category, area, or ingredient, detailed preparation views, and validated contact forms.',
+        en: 'Recipe app built on TheMealDB. Search by name or first letter, filter by category, area or ingredient, and open any meal for the full recipe.',
         ar: 'تطبيق ويب ديناميكي لاستكشاف الوصفات بالاعتماد على TheMealDB API. يتيح البحث بالاسم أو الحرف الأول، والتصفية حسب التصنيف أو الدولة أو المكونات، وعرض تفاصيل التحضير، ونموذج تواصل مزود بآلية تحقق دقيقة.',
       },
       highlights: {
         en: [
-          'Live search by meal name and starting letter',
-          'Filtering flows for categories, areas, and ingredients',
-          'Detailed meal view with animated side navigation',
-          'Regex validation across all contact form fields',
+          'Search by meal name or first letter',
+          'Filter by category, area or ingredient',
+          'Meal page with a sliding side menu',
+          'Every contact field checked with a regex',
         ],
         ar: [
           'بحث فوري باسم الوجبة أو الحرف الأول منها',
@@ -359,19 +358,19 @@ export const PROFILE = {
       id: 'task1-react',
       index: '02',
       title: { en: 'React Multi-Page SPA', ar: 'تطبيق React متعدد الصفحات' },
-      subtitle: { en: 'Component-Based Application Architecture', ar: 'بنية برمجية قائمة على المكونات القابلة لإعادة الاستخدام' },
+      subtitle: { en: 'Multi-page React app', ar: 'بنية برمجية قائمة على المكونات القابلة لإعادة الاستخدام' },
       category: 'react',
       categoryLabel: { en: 'React', ar: 'React' },
       description: {
-        en: 'Single-page web application developed with React 18 and React Router v6, featuring modular reusable components, a shared layout structure, and dedicated routes for Home, About, Portfolio, Contact, and Admin.',
+        en: 'React 18 app with React Router v6. Shared layout, reusable components, and separate routes for Home, About, Portfolio, Contact and Admin.',
         ar: 'تطبيق ويب أحادي الصفحة (SPA) مطوّر باستخدام React 18 وReact Router v6، يعتمد على مكونات برمجية منظمة وقابلة لإعادة الاستخدام، وهيكل موحد، ومسارات مستقلة لكل من الرئيسية، عنّي، الأعمال، التواصل، والإدارة.',
       },
       highlights: {
         en: [
-          'Client-side routing with React Router v6',
-          'Shared persistent layout with Navbar and Footer',
-          'Modular component structure for multiple views',
-          'Responsive Bootstrap 5 grid with FontAwesome icons',
+          'Routing handled by React Router v6',
+          'One layout with a shared navbar and footer',
+          'Components reused across pages',
+          'Bootstrap 5 grid with FontAwesome icons',
         ],
         ar: [
           'تنقل فوري بين الصفحات عبر React Router v6',
@@ -390,19 +389,19 @@ export const PROFILE = {
       id: 'book-mark',
       index: '03',
       title: { en: 'Book-Mark', ar: 'Book-Mark — أداة إدارة الروابط' },
-      subtitle: { en: 'Bookmark Manager (CRUD)', ar: 'تطبيق لإدارة وحفظ الروابط المفضلة' },
+      subtitle: { en: 'Bookmark manager', ar: 'تطبيق لإدارة وحفظ الروابط المفضلة' },
       category: 'javascript',
       categoryLabel: { en: 'JavaScript', ar: 'JavaScript' },
       description: {
-        en: 'Lightweight web utility for saving, organizing, visiting, and deleting bookmarked websites, featuring real-time Regex URL validation and persistent browser storage via localStorage.',
+        en: 'A small tool to save, open and delete bookmarks. The URL is checked with a regex as you type, and the list survives a reload through localStorage.',
         ar: 'أداة ويب عملية لحفظ المواقع المفضلة وتنظيمها وزيارتها وحذفها، مع التحقق الفوري من صحة صيغة الروابط باستخدام Regex، وحفظ البيانات محلياً في المتصفح عبر localStorage.',
       },
       highlights: {
         en: [
-          'Complete add, visit, and delete workflow',
-          'Regex validation ensuring valid URL formats',
-          'Persistent client-side storage via localStorage',
-          'Clean, responsive table presentation',
+          'Add, open and delete bookmarks',
+          'URL checked with a regex before it is saved',
+          'List stays after a reload (localStorage)',
+          'Table that works on a phone',
         ],
         ar: [
           'دورة عمل متكاملة لإضافة الروابط وزيارتها وحذفها',
@@ -421,19 +420,19 @@ export const PROFILE = {
       id: 'smart-login',
       index: '04',
       title: { en: 'Smart Auth Flow', ar: 'نظام المصادقة وتسجيل الدخول' },
-      subtitle: { en: 'Multi-Page Login & Registration Interface', ar: 'واجهة متعددة الصفحات لتسجيل الدخول وإنشاء الحسابات' },
+      subtitle: { en: 'Login and sign-up pages', ar: 'واجهة متعددة الصفحات لتسجيل الدخول وإنشاء الحسابات' },
       category: 'javascript',
       categoryLabel: { en: 'JavaScript', ar: 'JavaScript' },
       description: {
-        en: 'Multi-page authentication interface covering sign-up, sign-in, and protected welcome views, handling user persistence and input validation feedback via localStorage.',
+        en: 'Sign-up, sign-in and a welcome page that only shows after login. Users are stored in localStorage, and bad input gets a clear error.',
         ar: 'واجهة تسجيل دخول وإنشاء حساب متعددة الصفحات تشمل صفحات التسجيل، والدخول، والترحيب، مع إدارة بيانات المستخدمين وعرض رسائل التحقق من المدخلات عبر localStorage.',
       },
       highlights: {
         en: [
-          'Structured sign-up, login, and landing views',
-          'Client-side credential checks with localStorage',
-          'Clear validation feedback for invalid inputs',
-          'Lightweight vanilla HTML, CSS, and JavaScript',
+          'Sign-up, sign-in and welcome pages',
+          'Login checked in the browser with localStorage',
+          'Clear error message on bad input',
+          'Plain HTML, CSS and JavaScript',
         ],
         ar: [
           'فصل واضح بين صفحات التسجيل والدخول والترحيب',
@@ -452,8 +451,8 @@ export const PROFILE = {
   skills: [
     {
       id: 'it',
-      title: { en: 'IT & Operations', ar: 'تقنية المعلومات وتشغيل الأنظمة' },
-      subtitle: { en: 'Primary focus', ar: 'مجال التركيز الأساسي' },
+      title: { en: 'IT and operations', ar: 'تقنية المعلومات وتشغيل الأنظمة' },
+      subtitle: { en: 'Main focus', ar: 'مجال التركيز الأساسي' },
       icon: 'server',
       items: [
         'Windows Server (AD / GPO)',
@@ -468,22 +467,22 @@ export const PROFILE = {
     },
     {
       id: 'apis',
-      title: { en: 'Systems & Workflow', ar: 'الأنظمة ومنهجيات العمل' },
-      subtitle: { en: 'Structured execution', ar: 'تنفيذ منظم وممنهج' },
+      title: { en: 'Systems and workflow', ar: 'الأنظمة ومنهجيات العمل' },
+      subtitle: { en: 'How I run work', ar: 'تنفيذ منظم وممنهج' },
       icon: 'layers',
-      items: ['Systems & APIs', 'Agile (Scrum)', 'Jira', 'Git & GitHub', 'Analytical Problem Solving'],
+      items: ['Systems & APIs', 'Agile (Scrum)', 'Jira', 'Git & GitHub', 'Problem solving'],
     },
     {
       id: 'soft',
-      title: { en: 'Instruction & Communication', ar: 'التدريب والتواصل المهني' },
-      subtitle: { en: 'Clarity & collaboration', ar: 'الوضوح والعمل الجماعي' },
+      title: { en: 'Instruction and communication', ar: 'التدريب والتواصل المهني' },
+      subtitle: { en: 'How I work with people', ar: 'الوضوح والعمل الجماعي' },
       icon: 'users',
       items: ['Technical Instruction', 'Mentoring', 'Professional Communication', 'Presentation', 'Adaptability', 'Team Collaboration'],
     },
     {
       id: 'frontend',
-      title: { en: 'Web Background', ar: 'الخلفية التقنية للويب' },
-      subtitle: { en: 'Prior training & coursework', ar: 'التدريب والمشاريع السابقة' },
+      title: { en: 'Web background', ar: 'الخلفية التقنية للويب' },
+      subtitle: { en: 'From training and coursework', ar: 'التدريب والمشاريع السابقة' },
       icon: 'code',
       items: ['HTML5', 'CSS3', 'JavaScript (ES6+)', 'React.js Fundamentals', 'Responsive Design', 'Bootstrap 5', 'UX / UI Fundamentals'],
     },
@@ -504,67 +503,67 @@ export const UI_COPY = {
       contact: 'Contact',
     },
     hero: {
-      viewWork: 'Technical Archive',
-      contactMe: 'Contact Me',
-      cardTitle: 'Executive Profile',
-      cardStatus: 'Active in IT',
+      viewWork: 'See the projects',
+      contactMe: 'Contact me',
+      cardTitle: 'Profile',
+      cardStatus: 'In IT now',
     },
     sections: {
-      about: { num: '01', eyebrow: 'About', title: 'How I work in IT.' },
+      about: { num: '01', eyebrow: 'About', title: 'How I work in IT' },
       experience: {
         num: '02',
-        eyebrow: 'Career & Education',
-        title: 'Experience & Academic Background.',
-        certsTitle: 'Diplomas & Training',
+        eyebrow: 'Career and education',
+        title: 'Experience and education',
+        certsTitle: 'Diplomas and training',
       },
       projects: {
         num: '03',
-        eyebrow: 'Technical Archive',
-        title: 'Previous Technical Projects.',
+        eyebrow: 'Earlier work',
+        title: 'Earlier projects',
         subtitle:
-          'Earlier hands-on projects completed during academic studies and Route Academy training, available live on GitHub Pages.',
+          'Projects I built during my degree and at Route Academy. All of them are still live on GitHub Pages.',
         filters: {
           all: 'All',
           react: 'React',
           api: 'API',
           javascript: 'JavaScript',
         },
-        liveDemo: 'Live Demo',
-        sourceCode: 'Source Code',
+        liveDemo: 'Live demo',
+        sourceCode: 'Source',
         repoOnly: 'Repository',
-        viewDetails: 'View Details',
+        viewDetails: 'Details',
         highlightsLabel: 'Key Highlights',
         techLabel: 'Technologies',
-        moreOnGithub: 'View GitHub Profile',
+        moreOnGithub: 'My GitHub',
       },
       skills: {
         num: '04',
-        eyebrow: 'Competencies',
-        title: 'Skills & Languages.',
+        eyebrow: 'Skills',
+        title: 'Skills and languages',
         languagesLabel: 'Languages',
       },
       contact: {
         num: '05',
         eyebrow: 'Contact',
-        title: 'Get in Touch.',
+        title: 'Get in touch',
         subtitle:
-          'For IT opportunities, professional inquiries, or technical collaboration, feel free to reach out directly via email or the form below.',
+          'If you have an IT role, a question, or a project to discuss, email me or use the form.',
         copyEmail: 'Copy email',
         copied: 'Copied',
         whatsapp: 'WhatsApp',
         phone: 'Phone',
         location: 'Location',
         form: {
-          name: 'Full Name',
+          name: 'Full name',
           namePlaceholder: 'Your full name',
-          email: 'Email Address',
+          email: 'Email',
           emailPlaceholder: 'name@company.com',
           message: 'Message',
           messagePlaceholder: 'Write your message here...',
-          send: 'Send Message',
-          sendingNote: 'Opens your default email client with the message pre-filled.',
-          error: 'Please enter your name, a valid email address, and a message.',
-          success: 'Your message is ready in your email client.',
+          send: 'Send message',
+          sendingNote: 'This opens your email app with the message filled in.',
+          error: 'Add your name, a valid email and a message.',
+          success: 'Your message is ready in your email app.',
         },
       },
     },
